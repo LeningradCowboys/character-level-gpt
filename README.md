@@ -18,14 +18,14 @@ The two notebooks can be run on Google Colab (GPU recommended) or locally. Each 
 
 | Notebook | Sections | Content |
 |----------|----------|---------|
-| `lab3_notebook_1-4.ipynb` | 0 – 4 | Environment setup, corpus analysis, tokenizer, model architecture, baseline training |
+| `lab3_notebook_1-4.ipynb` | 1 – 4 | Environment setup, corpus analysis, tokenizer, model architecture, baseline training |
 | `lab3_notebook_5-7.ipynb` | 5 – 7 | FlashAttention benchmark, hyperparameter exploration, poem generation and structural analysis |
 
 Run them in order: complete notebook 1–4 before starting 5–7, as the second notebook loads the baseline checkpoint produced by the first.
 
 **Colab:** Open each notebook in Google Colab, select a T4 GPU runtime, and run all cells. Checkpoints are backed up to Google Drive automatically.
 
-**Local:** Install dependencies with `pip install -r requirements.txt` and run with Jupyter. A GPU is required for training; CPU is sufficient for inspecting outputs and running analysis cells.
+**Local:** Install dependencies with `pip install -r requirements.txt` and run with Jupyter. A GPU is required for training.
 
 ## Project Structure
 
